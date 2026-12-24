@@ -28,7 +28,7 @@ It works on Windows 11 and Windows 10.
 
 ## How to run it
 
-1. Download [`Get-ActivationHelp.ps1`](Get-ActivationHelp.ps1): open the file, then click the download button.
+1. Download [`Get-ActivationHelp.ps1`](https://github.com/30SecondPCTips/windows-not-activated/releases/latest/download/Get-ActivationHelp.ps1). One click: the file goes to your Downloads folder.
 2. Open the Start menu, type **PowerShell** and open **Windows PowerShell**.
 3. Paste this line and press Enter:
 
@@ -142,6 +142,7 @@ $info.WhatToDo    # the steps, as a list
 ## Learn more
 
 - Check your license type: [windows-license-check](https://github.com/30SecondPCTips/windows-license-check) shows whether your license is Retail, OEM or Volume
+- Windows 11 generic keys explained: [what they do, and why they don't activate Windows](https://gist.github.com/30SecondPCTips/f3f4f763cf7efc15c196555690630e19)
 - Full guide: [OEM vs Retail Windows Keys: what's the difference and how to check yours](https://kbkeys.com/oem-vs-retail-windows-keys/)
 - Watch: [OEM or Retail Windows key? Know this before you pay](https://www.youtube.com/shorts/OnktGw5Gk5Q) (30-second video)
 - More short tips: [30 Second PC Tips on YouTube](https://www.youtube.com/@30SecondPCTips)
